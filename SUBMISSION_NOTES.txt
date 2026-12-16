@@ -1,0 +1,25 @@
+Employee Management System - Improved submission
+
+Included:
+- Laravel application source
+- Blade views, controllers, models and migrations
+- README installation instructions
+
+Excluded intentionally:
+- .env (contains local configuration/secrets)
+- node_modules and vendor (reinstall with npm install / composer install)
+- local SQLite database file
+- runtime logs and generated caches
+
+Before demonstration:
+1. Back up your database.
+2. Run composer install.
+3. Configure .env.
+4. Run php artisan migrate.
+5. Run npm install && npm run build.
+6. Test login, CRUD, search, attendance filters and salary calculations.
+
+Excel export update:
+- Employee and salary "Export to Excel" buttons now download real .xlsx workbooks.
+- Employee bulk import remains CSV UTF-8; this is intentional and works with Excel-saved CSV files.
+- XLSX generation uses PHP's ZipArchive extension. If export reports that ZipArchive is unavailable, enable extension=zip in the active php.ini used by WAMP/PHP and restart Apache.
